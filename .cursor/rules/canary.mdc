@@ -1,0 +1,12 @@
+---
+description: Start every reply with the canary line so a missing line shows the chat has lost context.
+alwaysApply: true
+---
+
+# Canary
+
+The first line of every reply is exactly:
+
+Canary Status = Good
+
+Keep the wording, the spaces, and the equals sign. A missing or altered line means this chat has lost its context.
